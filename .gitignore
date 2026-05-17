@@ -1,0 +1,6 @@
+# Hanya track 3 file Python yang diwajibkan spek Tubes Jarkom
+*
+!.gitignore
+!client.py
+!proxy.py
+!webserver.py
