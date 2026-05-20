@@ -1,13 +1,3 @@
-"""
-webserver.py — Tubes Jarkom (Modul 8) — Komponen Web Server.
-
-Menjalankan dua layanan secara paralel:
-  1. HTTP/TCP server pada port 8000  (SOCK_STREAM, thread-per-connection)
-  2. UDP echo server pada port 9000  (SOCK_DGRAM)
-
-Aset HTML/resource dilayani dari direktori yang sama dengan file ini.
-"""
-
 import argparse
 import os
 import socket
