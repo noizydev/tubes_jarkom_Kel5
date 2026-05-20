@@ -1,17 +1,3 @@
-"""
-proxy.py — Tubes Jarkom (Modul 8) — Proxy Server.
-
-Tugas:
-  - Menerima HTTP request dari client (port 8080, TCP)
-  - Cek cache lokal (folder ./cache/) berdasar URL hash
-      * HIT  → kirim langsung dari cache (log HIT)
-      * MISS → forward ke web server (default 127.0.0.1:8000), simpan,
-               lalu kirim ke client (log MISS)
-  - Error mapping: koneksi ke upstream gagal → 502 Bad Gateway,
-                   timeout upstream            → 504 Gateway Timeout
-  - Konkurensi: thread-per-connection, cache dilindungi threading.Lock
-"""
-
 import argparse
 import hashlib
 import os
