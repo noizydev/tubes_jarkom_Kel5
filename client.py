@@ -1,16 +1,3 @@
-"""
-client.py — Tubes Jarkom (Modul 8) — Client.
-
-Dua mode:
-  python client.py -mode tcp   → HTTP GET via proxy (default 127.0.0.1:8080)
-  python client.py -mode udp   → UDP pinger ke server (default 127.0.0.1:9000),
-                                 min. 10 paket, hitung RTT min/avg/max,
-                                 packet loss %, jitter (σ ΔRTT), throughput.
-
-Catatan: client TIDAK menghubungi web server secara langsung — semua HTTP
-melewati proxy (kepatuhan topologi Client → Proxy → Server).
-"""
-
 import argparse
 import socket
 import statistics
